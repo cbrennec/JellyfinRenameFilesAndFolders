@@ -118,6 +118,11 @@ rename_log_20250101_143000.txt
 The log contains all actions taken (or simulated in dry-run), including skipped and failed items.
 
 ---
+## ToDos
+* different files for different film versions (e.g. Directors Cut) are not recognized
+* split movies like Ben Hur that com in multiple parts are not recognized
+* language is so far german only
+---
 
 ## License
 
